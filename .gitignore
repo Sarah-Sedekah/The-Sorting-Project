@@ -1,0 +1,15 @@
+venv
+train
+test
+valid
+run
+.pt
+.vscode
+sketch_aug25a
+config.yaml
+data.yaml
+desktop.ini
+litter_detection.ipynb
+py.py
+yolov8n.pt
+yolov9s.pt
